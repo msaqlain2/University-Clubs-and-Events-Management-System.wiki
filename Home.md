@@ -35,8 +35,7 @@ University Clubs and Events Management System is a Laravel 10 web application de
 
 ### Event Creation
 
-![image](https://github.com/user-attachments/assets/66f2b7c2-eb6c-45f7-bdb5-c1dfad248a35)
-
+![image](https://github.com/user-attachments/assets/31905821-b82e-4a56-bf84-32e98bf5dfdd)
 
 # Getting Started
 
