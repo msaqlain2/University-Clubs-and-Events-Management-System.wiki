@@ -23,6 +23,21 @@ University Clubs and Events Management System is a Laravel 10 web application de
 * **Join Clubs**: Join clubs created by Admins.
 * **Join Events**: Participate in events organized by specific Event Coordinators.
 
+### Screenshot
+
+**Dashboard**
+
+![image](https://github.com/user-attachments/assets/e36c1951-552f-4eb8-9dd1-bc7dafc2bb54)
+
+### Student View
+
+![image](https://github.com/user-attachments/assets/19c7d9ac-9416-4cce-a9ba-7e774d6f3ed6)
+
+### Event Creation
+
+![image](https://github.com/user-attachments/assets/66f2b7c2-eb6c-45f7-bdb5-c1dfad248a35)
+
+
 # Getting Started
 
 ## Prerequisites
